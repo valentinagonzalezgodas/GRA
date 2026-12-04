@@ -3,8 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <title>Mean Girls | Valentina Gonzalez Godas</title>
+	
 	<style>
-			
+		@font-face {
+    	font-family: 'Ransom';
+   		src: url('Ransom.woff2') format('woff2'),
+        url('Ransom.woff') format('woff');
+    	font-weight: normal;
+    	font-style: normal;
+    	font-display: swap;
+	}
+	@font-face {
+    font-family: 'Milky Biscuit';
+    src: url('MilkyBiscuit.woff2') format('woff2'),
+        url('MilkyBiscuit.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+		
 		
 		body{
 			background-color:#FFD6D6;
@@ -25,14 +46,13 @@
 			text-align: center;
 			padding: 10px 0;
 			word-spacing: 15px;
-			font-family:Constantia, "Lucida Bright", "DejaVu Serif", Georgia, "serif"; 
-			font-size: 35px;
+			font-family: 'Milky Biscuit';
+			font-size: 40px;
 		}
 		
 		nav li:hover {
 			color: #B00001;
 			cursor: pointer;
-			
 		}
 		
 		ul{
@@ -48,18 +68,33 @@
 		footer{
 			padding: 20px;
 			font-size: 18px;
+			color: white;
 		}
 		
 		h2{
-			font-size: 50px;
-			color: #6A005C;
+			font-family: 'Ransom';
+			font-size: 100px;
+			color: white;
+			letter-spacing: 7px;
+			margin: 4% 0 0 0;
+			
 		}
 		
 		h3{
-			font-size: 22px;
+			font-size: 30px;
 			color: white;
-			font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+			font-family: 'Milky Biscuit';
+			letter-spacing: 2px;
+			
 		}
+		
+		.Kiss{
+			position: absolute;
+			right: 518px;
+			
+		}
+		
+		
 		
 		.Trailer{
 			background-color: #B393C1;
@@ -99,10 +134,10 @@
 			
 		}
 		.SynopsisText{
-			width: 50%;
+			width: 55%;
     		display: inline-block;
     		vertical-align: middle;
-    		padding: 0% 0% 10% 10%;
+    		padding: 0% 0% 0% 10%;
     		box-sizing: border-box;
    			text-align: left;
 			
@@ -110,12 +145,17 @@
 		.MeanGirlsPosterCover{
 			position: absolute;
 			top: 795px;
-			left: 900px;
+			left: 1000px;
 		}
 		.CharactersSection{
-			height: 500px;
+			height: 510px;
 			text-align: center;
 			
+		}
+		.CharactersText{
+			margin: 0 0 0 0;
+			padding-top: 2%;
+			padding-bottom: 1%;
 		}
 		.CharactersPhotos{
 			display: flex;
@@ -123,9 +163,30 @@
    			gap: 40px;
     		margin-bottom: 200px;
 		}
-		
-		
-		
+		.Soundtrack{
+			height: 540px;
+			background-color: #B393C1;
+			text-align: center;
+			padding: 10px;
+			
+		}
+		.SoundtrackText{
+			margin: 0 0 0 0;
+			padding-top: 2%;
+			padding-bottom: 1%;
+		}
+		.Spotify{
+			display: flex;
+   			justify-content: center;
+			gap; 70px;
+			margin-bottom: 100px;
+		}
+		.MovieSoundtrack{
+			padding-right: 15px;
+		}
+		.BrodwaySoundtrack{
+			padding-left: 15px;
+		}
 	</style>
 	
 	
@@ -165,13 +226,14 @@
 		<section class="Synopsis">
 			<img src="MeanGirlsCoverPoster.jpg" height="450" class="MeanGirlsPosterCover">
 			<div class="SynopsisText">
+				<img src="Kiss.png" height="60" class="Kiss">
 				<h2>Synopsis</h2>
-				<h3>Mean Girls follows 16-year-old Cady Heron, a newly enrolled high school student who enters the cutthroat social hierarchy of suburban Illinois after years of homeschooling in Africa. Befriended by outcasts Janis and Damian, Cady agrees to go undercover inside "the Plastics"—an elite clique ruled by the manipulative Regina George—to sabotage them from the inside. However, as Cady grows closer to the group and develops a crush on Regina's ex-boyfriend, Aaron Samuels, she slowly adopts their toxic habits and turns into a "mean girl" herself.</h3>
+				<h3>Mean Girls follows 16-year-old Cady Heron, a newly enrolled high school student who enters the cutthroat social hierarchy of suburban Illinois after years of homeschooling in Africa. Befriended by outcasts Janis and Damian, Cady agrees to go undercover inside "the Plastics"—an elite clique ruled by the manipulative Regina George—to sabotage them from the inside.</h3>
 			</div>
 		</section>
 		
 		<section class="CharactersSection">
-			<h2>Characters</h2>
+			<h2 class="CharactersText">Characters</h2>
 			<div class="CharactersPhotos">
 				<div class="Karen">
 					<img src="KarenPolaroid.png" height="320">
@@ -186,8 +248,16 @@
 					<img src="GretchenPolaroid.png" height="320">
 				</div>
 			</div>
+		</section>
+		
+		<section class="Soundtrack">
+			<h2 class="SoundtrackText">Soundtrack</h2>
 			
+				<div class="Spotify"> 
+			<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1vBx0cRl7IHpeLGNy7EPp2?utm_source=generator&si=347469eac6b04a5c" width="40%" height="358" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" class="MovieSoundtrack"></iframe>
 			
+			<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/6m7n9JuAOMcy8X3ntO0Ktf?utm_source=generator&si=ba6d14336ff245bd" width="40%" height="358" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" class="BrodwaySoundtrack"></iframe>
+				</div>
 		</section>
 		
 		</main>
